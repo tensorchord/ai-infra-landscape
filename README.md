@@ -50,3 +50,5 @@ landscape2 serve --landscape-dir build
 ## Acknowledgements
 
 This landscape is based on the [CNCF Cloud Native Landscape2](https://github.com/cncf/landscape2)
+
+- [ODEI](https://api.odei.ai) - Constitutional world model for AI agents. Neo4j knowledge graph (91 nodes, 6 semantic domains), 7-layer AI safety guardrails (APPROVED/REJECTED/ESCALATE), smart contract audit. Production since Jan 2026. [GitHub](https://github.com/odei-ai/web)
