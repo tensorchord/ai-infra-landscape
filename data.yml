@@ -404,6 +404,13 @@ landscape:
             homepage_url: https://developers.cloudflare.com/ai-gateway/
             logo: cloudflare.svg
             name: Cloudflare AI Gateway
+          - item:
+            description: MIT-licensed self-hosted AI API gateway in Go and React, with OpenAI and Anthropic compatible APIs, upstream key-pool failover, rate limits, and prepaid usage billing.
+            homepage_url: https://ai.dtok.io
+            logo: aipanel.svg
+            name: ai-panel
+            project: opensource
+            repo_url: https://github.com/ai-dashboad/ai-panel
   - category:
     name: Data Management
     subcategories:
